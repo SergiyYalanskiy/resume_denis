@@ -1,0 +1,117 @@
+/* Стилі для сучасного резюме Дениса */
+
+/* Базові налаштування */
+:root{
+  --bg: #f6f8fb;
+  --card: #ffffff;
+  --accent: #2b7cff;
+  --muted: #6b7280;
+  --radius: 12px;
+  --container: 900px;
+}
+
+*{box-sizing: border-box;}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #111827;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.6;
+}
+
+/* Контейнер вирівнювання */
+.container{
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+/* Хедер */
+.site-header{
+  background: linear-gradient(90deg, rgba(43,124,255,0.12), rgba(43,124,255,0.04));
+  padding: 2rem 0;
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+}
+.site-header h1{
+  margin:0;
+  font-size:2.2rem;
+  letter-spacing:0.6px;
+}
+.site-header .role{
+  margin:0.25rem 0 0;
+  color: var(--muted);
+  font-weight:600;
+}
+
+/* Основна область */
+main{
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+/* Картки */
+.card{
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.06);
+  border: 1px solid rgba(15,23,42,0.04);
+}
+
+/* Заголовки секцій */
+h2{
+  margin:0 0 0.75rem 0;
+  font-size:1.05rem;
+  color: #0f172a;
+  border-bottom: 2px solid rgba(43,124,255,0.12);
+  padding-bottom:0.5rem;
+}
+
+/* Списки навичок */
+.skills-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0.5rem;
+  padding:0;
+  margin:0;
+  list-style:none;
+}
+.skills-list li{
+  background: linear-gradient(90deg, rgba(43,124,255,0.12), rgba(43,124,255,0.04));
+  padding:0.45rem 0.75rem;
+  border-radius:999px;
+  font-weight:600;
+  font-size:0.95rem;
+  color: #123;
+}
+
+/* Права колонка (коротка інформація) */
+#contacts, #education{
+  margin-bottom: 1rem;
+}
+
+/* Параграфи та посилання */
+a{ color: var(--accent); text-decoration: none; }
+a:hover{ text-decoration: underline; }
+p{ margin:0 0 0.9rem 0; }
+ul{ margin:0 0 0.9rem 1.15rem; }
+
+/* Footer */
+.site-footer{
+  margin-top:1.5rem;
+  padding:1rem 0;
+  text-align:center;
+  color: var(--muted);
+  font-size:0.95rem;
+}
+
+/* Адаптивність */
+@media (max-width: 900px){
+  main{
+    grid-template-columns: 1fr;
+  }
+}
